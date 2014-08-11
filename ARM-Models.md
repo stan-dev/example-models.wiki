@@ -2,8 +2,8 @@ The models in [Data Analysis Using Regression Analysis and Multilevel/Hierarchic
 
 The models are sorted by...
 
-* [Chapter](https://github.com/stan-dev/stan/wiki/ARM-Models-Sorted-by-Chapter)
+* [Chapter](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter)
 
-* [Name](https://github.com/stan-dev/stan/wiki/ARM-Models-Sorted-by-Name)
+* [Name](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Name)
 
-* [Model Type](https://github.com/stan-dev/stan/wiki/ARM-Models-Sorted-by-Type)
+* [Model Type](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Type)
