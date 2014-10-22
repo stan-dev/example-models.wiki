@@ -1,11 +1,19 @@
-The following suites of examples are available.
+The following books have example models translated to Stan
 
 * [BUGS Examples](https://github.com/stan-dev/example-models/wiki/BUGS-Examples)
 <br />
- BUGS example models volumes 1--3, translated to Stan.
+ BUGS example models volumes 1--3.
+<br />
+David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhalter (2012)
+<i>The BUGS Book: A Practical Introduction to Bayesian Analysis</i>. CRC Press.
 
-* [ARM Models](https://github.com/stan-dev/example-models/wiki/ARM-Models) 
-<br /> Applied regression modeling examples from Andrew Gelman and Jennifer Hill (2006) <i>Data Analysis Using Regression and Multilevel/Hierarchical Models</i>, Cambridge University Press.
+* [ARM Examples](https://github.com/stan-dev/example-models/wiki/ARM-Models) 
+<br /> Applied regression modeling examples from
+<br /> Andrew Gelman and Jennifer Hill (2006) <i>Data Analysis Using Regression and Multilevel/Hierarchical Models</i>, Cambridge University Press.
+
+* [<i>Bayesian Cognitive Modeling</i> Examples](https://github.com/stan-dev/example-models/tree/master/Bayesian_Cognitive_Modeling)
+<br /> Bayesian models of cognition, examples from:
+<br /> Michael Lee and Eric-Jan Wagenmakers (2013) <i>Bayesian Modeling for Cognitive Science: A Practical Course</i>, Cambridge Univesity Press.
 
 There are also examples available in the manual.
 
