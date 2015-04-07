@@ -1,3 +1,3 @@
 Best Practices
 
-Don't use inverse Gamma prior
+* Don't use inverse Gamma prior
