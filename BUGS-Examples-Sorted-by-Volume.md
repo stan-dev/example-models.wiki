@@ -23,11 +23,11 @@
   * [BUGS Background](http://www.openbugs.net/Examples/Equiv.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol1/equiv)
   * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol1/equiv/equiv.stan)
-* Inhalers: "ordered catagorical data"
+* Inhalers: "ordered categorical data"
   * [BUGS Background](http://www.openbugs.net/Examples/Inhalers.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol1/inhalers)
   * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol1/inhalers/inhalers.stan)
-* Kidney: "Weibull regression with random efects"
+* Kidney: "Weibull regression with random effects"
   * [BUGS Background](http://www.openbugs.net/Examples/Kidney.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol1/kidney)
   * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol1/kidney/kidney.stan)
