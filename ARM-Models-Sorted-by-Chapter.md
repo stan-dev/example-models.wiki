@@ -9,8 +9,8 @@ If there is a * next to a model name, then the model DOES NOT currently work wit
 * [Chapter 6 - Generalized Linear Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-6---generalized-linear-models)
 * [Chapter 7 - Simulation of Probability Models and Statistical Inference](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-7---simulation-of-probability-models-and-statistical-inferences)
 * [Chapter 8 - Simulation for Checking Statistical Procedures and Model Fits](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-8---simulation-for-checking-statistical-procedures-and-model-fits)
-* [Chapter 9 - Casual Inference Using Regression on the Treatment Variable](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-9---casual-inference-using-regression-on-the-treatment-variable)
-* [Chapter 10 - Casual Inference Using More Advanced Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-10---casual-inference-using-more-advanced-models)
+* [Chapter 9 - Causal Inference Using Regression on the Treatment Variable](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-9---causal-inference-using-regression-on-the-treatment-variable)
+* [Chapter 10 - Causal Inference Using More Advanced Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-10---causal-inference-using-more-advanced-models)
 * [Chapter 11 - Multilevel Structures](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-11---multilevel-structures)
 * [Chapter 12 - Multilevel Linear Models: the Basics](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-12---multilevel-linear-models-the-basics)
 * [Chapter 13 - Multilevel Linear Models: Varying Slopes, Non-Nested Models, and Other Complexities](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-13---multilevel-linear-models-varying-slopes-non-nested-models-and-other-complexities)
@@ -23,7 +23,7 @@ If there is a * next to a model name, then the model DOES NOT currently work wit
 * [Chapter 20 - Sample Size and Power Calculations](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-20---sample-size-and-power-calculations)
 * [Chapter 21 - Understanding and Summarizing the Fitted Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-21---understanding-and-summarizing-the-fitted-models)
 * [Chapter 22 - Analysis of Variance](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-22---analysis-of-variance)
-* [Chapter 23 - Casual Inference Using Multilevel Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-23---casual-inference-using-multilevel-models)
+* [Chapter 23 - Causal Inference Using Multilevel Models](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-23---causal-inference-using-multilevel-models)
 * [Chapter 24 - Model Checking and Comparison](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-24---model-checking-and-comparison)
 * [Chapter 25 - Missing-Data Imputation](https://github.com/stan-dev/example-models/wiki/ARM-Models-Sorted-by-Chapter#chapter-25---missing-data-imuptation)
 
@@ -432,7 +432,7 @@ lm (y ~ y_lag)
 
 ***
 
-#### [Chapter 9 - Casual Inference Using Regression on the Treatment Variable](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.9)
+#### [Chapter 9 - Causal Inference Using Regression on the Treatment Variable](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.9)
 
   * [9.3 Randomized Experiments - convert regression.2tables](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.9/9.3_RandomizedExperiments.R)
 
@@ -472,7 +472,7 @@ lm (post_test ~ supp + pre_test)
 
 ***
 
-#### [Chapter 10 - Casual Inference Using More Advanced Models](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.10)
+#### [Chapter 10 - Causal Inference Using More Advanced Models](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.10)
 
   * [10.3 Matching - MISSING DATA](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.10/10.3_Matching.R)
 
@@ -498,7 +498,7 @@ lm (score1 ~ party + I(z*(party==0)) + I(z*(party==1)), subset=incs)
 lm (score1 ~ party + x + party:x, subset=incs)
 `
 
-  * [10.5 Casual Effects Using IV](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.10/10.5_CasualEffectsUsingIV.R)
+  * [10.5 Causal Effects Using IV](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.10/10.5_CausalEffectsUsingIV.R)
 
    * [sesame_one_pred_a](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.10/sesame_one_pred_a.stan): linear model with one predictor  
 `
@@ -1028,7 +1028,7 @@ lmer (y ~ 1 + (1 | county))
 
 ***
 
-#### [Chapter 23 - Casual Inference Using Multilevel Models](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.23)
+#### [Chapter 23 - Causal Inference Using Multilevel Models](https://github.com/stan-dev/example-models/tree/master/ARM/Ch.23)
 
   * [23.1 Multilevel Aspects of Data Collection](https://github.com/stan-dev/example-models/blob/master/ARM/Ch.23/23.1_MultilevelAspectsofDataCollection.R)
 
