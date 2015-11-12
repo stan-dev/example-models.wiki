@@ -13,7 +13,9 @@
 * Beetles: "choice of link function"
   * [BUGS Background](http://www.openbugs.net/Examples/Beetles.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol2/beetles)
-  * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/beetles/beetles.stan)
+  * [Complementary Log-Log Link Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/beetles/beetles_cloglog.stan)
+  * [Logit Link Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/beetles/beetles_logit.stan)
+  * [Probit Link Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/beetles/beetles_probit.stan)
 * Biopsies: "discrete variable latent class model"
   * [BUGS Background](http://www.openbugs.net/Examples/Biopsies.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol2/biopsies)
