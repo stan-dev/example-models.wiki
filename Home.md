@@ -17,4 +17,4 @@ David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhal
 
 There are also examples available in the manual.
 
-* [<i>Stan User's Guide and Reference Manual</i>](http://mc-stan.org/manual.html)
+* [<i>Stan User's Guide and Reference Manual</i>](http://mc-stan.org/documentation/)
