@@ -14,9 +14,7 @@ Info included:
 * inits (in case we want to cheat for test_ADVI)
 
 ###Progress 
-stan_demo stops at model 47 
-
-Note: Data file has been uploaded for model 47 and so should continue running past model 47, but do not know when it'll stop
+stan_demo stops at model 49 
 
 ## test_ADVI
 test_ADVI uses info from file created from test_NUTS to:
