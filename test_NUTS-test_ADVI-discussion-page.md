@@ -14,7 +14,7 @@ Info included:
 * inits (in case we want to cheat for test_ADVI)
 
 ###Progress 
-stan_demo stops at model 49 
+stan_demo stops at model 48 
 
 ## test_ADVI
 test_ADVI uses info from file created from test_NUTS to:
