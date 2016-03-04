@@ -2,16 +2,16 @@
 test_NUTS will create a file so that:
 
 Models included:
-1 Can run in NUTS
-2 Have Rhat under 1.1
-3 Chooses model with the better parametrization
+* Can run in NUTS
+* Have Rhat under 1.1
+* Chooses model with the better parametrization
 
 Info included:
-1 Rhat
-2 n_eff
-3 posterior means
-4 posterior sds
-5 inits (in case we want to cheat for test_ADVI)
+* Rhat
+* n_eff
+* posterior means
+* posterior sds
+* inits (in case we want to cheat for test_ADVI)
 
 ###Progress 
 stan_demo stops at model 47 
@@ -19,11 +19,11 @@ Note: Data file has been uploaded for model 47 and so should continue running pa
 
 ## test_ADVI
 test_ADVI uses info from file created from test_NUTS to:
-1 Run ADVI for meanfield and fullrank
-2 Return a matrix with the NUTS_info and ADVI means and ads
-3 Report on the abs max z-scores by:
- 1 Creating a histogram for each algorithm
- 2 Reporting on abs max z-scores above 1, below 1, and no z-scores
+* Run ADVI for meanfield and fullrank
+* Return a matrix with the NUTS_info and ADVI means and ads
+* Report on the abs max z-scores by:
+ + Creating a histogram for each algorithm
+ + Reporting on abs max z-scores above 1, below 1, and no z-scores
 
 ###Progress
 Code is done and waiting for test_NUTS
