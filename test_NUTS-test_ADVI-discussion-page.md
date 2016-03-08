@@ -14,7 +14,7 @@ Info included:
 * inits (in case we want to cheat for test_ADVI)
 
 ###Progress 
-stan_demo stops at model 48 
+stan_demo stops at model 165 
 
 ## test_ADVI
 test_ADVI uses info from file created from test_NUTS to:
@@ -41,3 +41,29 @@ ARM/Ch.13/radon_vary_si_chr.stan - mu_a had Rhat above 1.1, but is not used anyw
 ARM/Ch.17/17.1_radon_correlation.stan - no prior on sigma_a, sigma
 
 ARM/Ch.17/17.1_radon_vary_inter_slope.stan - Need non-centered parameterization
+
+ARM/Ch.17/17.4_multilevel_logistic.stan        
+
+ARM/Ch.19/election88_expansion.stan 
+
+ARM/Ch.19/election88.stan            
+
+ARM/Ch.19/pilots_expansion.stan 
+
+ARM/Ch.19/pilots.stan                  
+
+ARM/Ch.24/dogs_check.stan 
+
+ARM/Ch.24/dogs_log.stan                        
+
+ARM/Ch.24/dogs.stan 
+
+ARM/Ch.5/separation.stan                    
+
+ARM/Ch.6/earnings1.stan 
+
+ARM/Ch.7/earnings1.stan       
+
+ARM/Ch.8/roaches_overdispersion.stan 
+
+ARM/Ch.8/roaches.stan 
