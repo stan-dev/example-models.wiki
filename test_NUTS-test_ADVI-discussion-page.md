@@ -34,10 +34,10 @@ ARM/Ch.13/earnings_latin_square.stan - tried with tree depth 12, accept delta 0.
 
 ARM/Ch.13/earnings_vary_si_chr.stan - Tree depth 20, accept delta 0.999 55 minutes; still had issues and took long time to run **(NOT INCLUDED)**
             
-ARM/Ch.13/radon_inter_vary.stan - Need non-centered parameterization
+ARM/Ch.13/radon_inter_vary.stan - Need non-centered parameterization, but no priors on sigmas, low effective sample size so probably not good candidate **(NOT INCLUDED)**
 
 ARM/Ch.13/radon_vary_si_chr.stan - mu_a had Rhat above 1.1, but is not used anywhere in code; removed mu_a **(INCLUDED)**      
 
-ARM/Ch.17/17.1_radon_correlation.stan - no priors on sigmas, low effective sample size so probably not good candidate **(NOT INCLUDED)**
+ARM/Ch.17/17.1_radon_correlation.stan - 
 
 ARM/Ch.17/17.1_radon_vary_inter_slope.stan - Need non-centered parameterization
