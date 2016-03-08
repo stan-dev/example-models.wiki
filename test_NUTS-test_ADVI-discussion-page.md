@@ -38,6 +38,6 @@ ARM/Ch.13/radon_inter_vary.stan - Need non-centered parameterization, but no pri
 
 ARM/Ch.13/radon_vary_si_chr.stan - mu_a had Rhat above 1.1, but is not used anywhere in code; removed mu_a **(INCLUDED)**      
 
-ARM/Ch.17/17.1_radon_correlation.stan - no prior on sigma_a
+ARM/Ch.17/17.1_radon_correlation.stan - no prior on sigma_a, sigma
 
 ARM/Ch.17/17.1_radon_vary_inter_slope.stan - Need non-centered parameterization
