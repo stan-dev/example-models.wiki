@@ -44,9 +44,9 @@ ARM/Ch.17/17.1_radon_vary_inter_slope.stan - Need non-centered parameterization
 
 ARM/Ch.17/17.4_multilevel_logistic.stan - no prior on sigmas     
 
-ARM/Ch.19/election88_expansion.stan 
+ARM/Ch.19/election88_expansion.stan - no prior on sigmas
 
-ARM/Ch.19/election88.stan            
+ARM/Ch.19/election88.stan - no prior on sigmas           
 
 ARM/Ch.19/pilots_expansion.stan 
 
