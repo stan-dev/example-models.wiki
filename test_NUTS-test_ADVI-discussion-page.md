@@ -58,15 +58,15 @@ ARM/Ch.24/dogs_log.stan
 
 ARM/Ch.24/dogs.stan 
 
-ARM/Ch.5/separation.stan                    
+ARM/Ch.5/separation.stan - no prior on parameters                    
 
-ARM/Ch.6/earnings1.stan 
+ARM/Ch.6/earnings1.stan - no prior on parameters
 
-ARM/Ch.7/earnings1.stan       
+ARM/Ch.7/earnings1.stan - no prior on parameters
 
-ARM/Ch.8/roaches_overdispersion.stan 
+ARM/Ch.8/roaches_overdispersion.stan - parameters missing priors
 
-ARM/Ch.8/roaches.stan 
+ARM/Ch.8/roaches.stan - parameters missing priors
 
 basic_estimators/negative_binomial2.stan 
            
@@ -80,7 +80,7 @@ BPA/Ch.04/GLMM_Poisson2.stan
                                      
 BPA/Ch.06/Mh.stan 
                         
-BPA/Ch.10/js_super_indran.stan 
+BPA/Ch.10/js_super_indran.stan - no prior on sigma
                      
 bugs_examples/vol1/dyes/dyes.stan 
            
