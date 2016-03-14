@@ -48,7 +48,7 @@ ARM/Ch.19/election88_expansion.stan - no prior on sigmas
 
 ARM/Ch.19/election88.stan - no prior on sigmas           
 
-ARM/Ch.19/pilots_expansion.stan 
+ARM/Ch.19/pilots_expansion.stan - try changing tree depth to 15, adapt delta to 0.99; still had divergent iterations and hitting max tree depth
 
 ARM/Ch.19/pilots.stan                  
 
