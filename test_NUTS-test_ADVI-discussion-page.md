@@ -52,7 +52,7 @@ ARM/Ch.19/pilots_expansion.stan - try changing tree depth to 20, adapt delta to 
 
 ARM/Ch.19/pilots.stan - try changing tree depth to 20, adapt delta to 0.999; still had divergent iterations and low n_eff for certain parameters **(NOT INCLUDED)**                 
 
-ARM/Ch.24/dogs_check.stan 
+ARM/Ch.24/dogs_check.stan - - try changing tree depth to 15, adapt delta to 0.99; still had divergent iterations and took long time to run **(NOT INCLUDED)** 
 
 ARM/Ch.24/dogs_log.stan                        
 
