@@ -56,8 +56,6 @@ ARM/Ch.24/dogs_check.stan - try changing tree depth to 15, adapt delta to 0.99; 
 
 ARM/Ch.24/dogs_log.stan - try changing adapt delta to 0.9999, but still had 100+ divergent iterations after warmup **(NOT INCLUDED)**                    
 
-ARM/Ch.24/dogs.stan 
-
 ARM/Ch.5/separation.stan - no prior on parameters                    
 
 ARM/Ch.6/earnings1.stan - no prior on parameters
