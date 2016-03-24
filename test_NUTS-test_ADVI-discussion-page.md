@@ -66,9 +66,9 @@ ARM/Ch.8/roaches_overdispersion.stan - parameters missing priors
 
 ARM/Ch.8/roaches.stan - parameters missing priors
 
-basic_estimators/negative_binomial2.stan 
+basic_estimators/negative_binomial2.stan - takes long time for one iteration to run using seed, still hit max tree limit despite setting it to 20 **(NOT INCLUDED)**
            
-basic_estimators/normal_mixture_k_prop.stan 
+basic_estimators/normal_mixture_k_prop.stan  
                 
 basic_estimators/normal_mixture_k.stan 
                            
