@@ -9,11 +9,15 @@ David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhal
 
 * [ARM Examples](https://github.com/stan-dev/example-models/wiki/ARM-Models) 
 <br /> Applied regression modeling examples from
-<br /> Andrew Gelman and Jennifer Hill (2006) <i>Data Analysis Using Regression and Multilevel/Hierarchical Models</i>, Cambridge University Press.
+<br /> Andrew Gelman and Jennifer Hill (2006) <i>Data Analysis Using Regression and Multilevel/Hierarchical Models</i>. Cambridge University Press.
 
 * [<i>Bayesian Cognitive Modeling</i> Examples](https://github.com/stan-dev/example-models/tree/master/Bayesian_Cognitive_Modeling)
 <br /> Bayesian models of cognition, examples from:
-<br /> Michael Lee and Eric-Jan Wagenmakers (2013) <i>Bayesian Modeling for Cognitive Science: A Practical Course</i>, Cambridge Univesity Press.
+<br /> Michael Lee and Eric-Jan Wagenmakers (2013) <i>Bayesian Modeling for Cognitive Science: A Practical Course</i>. Cambridge Univesity Press.
+
+* [<i>Bayesian Population Analysis</i> Examples](https://github.com/stan-dev/example-models/tree/master/BPA)
+<br /> Bayesian models for ecology, translated from examples in:
+<br /> Marc Kéry and Michael Schaub (2012) <i>Bayesian Population Analysis using WinBUGS --- A Hierarchical Perspective</i>. Academic Press.
 
 There are also examples available in the manual.
 
