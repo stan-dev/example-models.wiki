@@ -1,10 +1,8 @@
-The following books have example models translated to Stan
+The following books have example models translated to Stan in this repo:
 
 * [BUGS Examples](https://github.com/stan-dev/example-models/wiki/BUGS-Examples)
-<br />
- BUGS example models volumes 1--3.
-<br />
-David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhalter (2012)
+<br /> BUGS example models volumes 1--3.
+<br /> David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhalter (2012)
 <i>The BUGS Book: A Practical Introduction to Bayesian Analysis</i>. CRC Press.
 
 * [ARM Examples](https://github.com/stan-dev/example-models/wiki/ARM-Models) 
@@ -22,3 +20,10 @@ David Lunn, Christopher Jackson, Nicky Best, Andrew Thomas, and David Spiegelhal
 There are also examples available in the manual.
 
 * [<i>Stan User's Guide and Reference Manual</i>](http://mc-stan.org/documentation/)
+
+The examples from the following books available externally.
+
+* [<i>Doing Bayesian Data Analysis</i> Examples](https://github.com/jhoupt/DBDA2Estan) <small style="color:#777777">[external GitHub]</small>.
+<br /> Bayesian models for introductory textbook, translated from examples in:
+<br />John Kruschke. 2015. [<i>Doing Bayesian Data Analysis, Second Edition: 
+A Tutorial with R, JAGS, and Stan</i>](http://www.indiana.edu/~kruschke/DoingBayesianDataAnalysis/). Academic Press.
