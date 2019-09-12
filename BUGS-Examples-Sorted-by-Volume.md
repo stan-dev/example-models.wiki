@@ -113,7 +113,7 @@
 * Cervix: "case - control study with errors in covariates"
   * [BUGS Background](http://www.openbugs.net/Examples/Cervix.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol2/cervix)
-  * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/cervix/cervix.stan)
+  * [Stan Code](https://github.com/stan-dev/example-models/blob/master/bugs_examples/vol2/cervix/cervix2.stan)
 * Dugongs: "nonlinear growth curve"
   * [BUGS Background](http://www.openbugs.net/Examples/Dugongs.html) 
   * [Stan Files](https://github.com/stan-dev/example-models/tree/master/bugs_examples/vol2/dugongs)
